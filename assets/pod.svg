@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 133" width="470" height="133" role="img">
+<title>Catalog pod replacement · 10.98 s · 102 of 103 probes passed</title>
+<rect x="1" y="1" width="468" height="131" rx="16" fill="#ecfaf7" stroke="#d8f5ee" stroke-width="2"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="23" y="33" font-size="18" fill="#096960" font-weight="700">Catalog pod replacement</text>
+<text x="22" y="78" font-size="38" font-weight="700" letter-spacing="-1.1" fill="#0b233d">10.98 s</text>
+<text x="23" y="108" font-size="17.5" fill="#2b475f">102 of 103 probes passed</text></g>
+<circle cx="414" cy="66.5" r="34" fill="#d8f5ee"/>
+<g transform="translate(396 48.5) scale(1.5)" fill="none" stroke="#096960" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></g>
+</svg>

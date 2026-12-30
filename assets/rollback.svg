@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 133" width="470" height="133" role="img">
+<title>Frontend rollback · 5 min 41 s · 3,556 of 3,556 probes passed</title>
+<rect x="1" y="1" width="468" height="131" rx="16" fill="#eef5ff" stroke="#e0ecff" stroke-width="2"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="23" y="33" font-size="18" fill="#164eaa" font-weight="700">Frontend rollback</text>
+<text x="22" y="78" font-size="38" font-weight="700" letter-spacing="-1.1" fill="#0b233d">5 min 41 s</text>
+<text x="23" y="108" font-size="17.5" fill="#2b475f">3,556 of 3,556 probes passed</text></g>
+<circle cx="414" cy="66.5" r="34" fill="#e0ecff"/>
+<g transform="translate(396 48.5) scale(1.5)" fill="none" stroke="#164eaa" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></g>
+</svg>
